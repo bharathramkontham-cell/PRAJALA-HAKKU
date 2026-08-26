@@ -1,0 +1,346 @@
+[
+  {
+    "id": "rythu-bandhu",
+    "name_en": "Rythu Bandhu (Farmer Investment Support)",
+    "name_te": "రైతు బంధు పథకం",
+    "category": "agriculture",
+    "state": "Telangana",
+    "eligibility": {
+      "occupations": ["farmer"],
+      "states": ["Telangana"],
+      "income_max": null,
+      "age_min": 18,
+      "age_max": 99,
+      "special_categories": ["none", "widow", "senior_citizen", "disabled", "sc_st", "minority", "single_woman"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "₹10,000 per acre per year direct farm investment support",
+    "benefit_te": "ఎకరాకు ఏడాదికి ₹10,000 పంట పెట్టుబడి సహాయం",
+    "estimated_annual_value": 20000,
+    "documents_en": [
+      "Pattadar Passbook (Land Title)",
+      "Aadhaar Card",
+      "Bank Account Passbook linked with Aadhaar"
+    ],
+    "documents_te": [
+      "పట్టాదారు పాస్‌బుక్ (భూమి యాజమాన్య పత్రం)",
+      "ఆధార్ కార్డు",
+      "ఆధార్‌తో లింక్ అయిన బ్యాంకు పాస్‌బుక్"
+    ],
+    "apply_via_en": "Agriculture Extension Officer (AEO) or local Mandal Revenue Office (MRO)",
+    "apply_via_te": "వ్యవసాయ విస్తరణ అధికారి (AEO) లేదా స్థానిక మండల రెవెన్యూ కార్యాలయం (MRO)",
+    "why_qualify_en": "You are a farmer in Telangana with agricultural land entitlement.",
+    "why_qualify_te": "మీరు తెలంగాణలో వ్యవసాయ భూమి హక్కు ఉన్న రైతు కాబట్టి మీకు ఈ సహాయం అందుతుంది."
+  },
+  {
+    "id": "aasara-pension",
+    "name_en": "Aasara Social Security Pension",
+    "name_te": "ఆసరా సామాజిక భద్రతా పింఛను",
+    "category": "social_security",
+    "state": "Telangana",
+    "eligibility": {
+      "occupations": ["any"],
+      "states": ["Telangana"],
+      "income_max": 25000,
+      "age_min": 18,
+      "age_max": 99,
+      "special_categories": ["senior_citizen", "widow", "disabled", "single_woman"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "₹2,016 to ₹3,016 per month (₹24,192–₹36,192/year)",
+    "benefit_te": "నెలకు ₹2,016 నుండి ₹3,016 వరకు సామాజిక పింఛను (ఏడాదికి ₹24,192–₹36,192)",
+    "estimated_annual_value": 24192,
+    "documents_en": [
+      "Aadhaar Card",
+      "Food Security Card (White Ration Card)",
+      "Age proof / Disability Certificate (SADAREM) / Death certificate of spouse"
+    ],
+    "documents_te": [
+      "ఆధార్ కార్డు",
+      "ఆహార భద్రతా కార్డు (తెల్ల రేషన్ కార్డు)",
+      "వయస్సు ధ్రువీకరణ / సదరం దివ్యాంగుల సర్టిఫికేట్ / భర్త మరణ ధ్రువీకరణ పత్రం"
+    ],
+    "apply_via_en": "MeeSeva Center, Gram Panchayat, or Ward Sachivalayam",
+    "apply_via_te": "మీసేవ కేంద్రం లేదా స్థానిక గ్రామ పంచాయతీ / వార్డు సచివాలయం",
+    "why_qualify_en": "You meet the age/social eligibility category and low-income criteria for guaranteed social security.",
+    "why_qualify_te": "సామాజిక భద్రత మరియు ఆర్థిక తోడ్పాటు కోసం మీరు ఈ పథకానికి పూర్తిగా అర్హులు."
+  },
+  {
+    "id": "ysr-cheyutha",
+    "name_en": "YSR Cheyutha (Empowerment for Women)",
+    "name_te": "వైఎస్సార్ చేయూత పథకం",
+    "category": "women_empowerment",
+    "state": "Andhra Pradesh",
+    "eligibility": {
+      "occupations": ["homemaker", "daily_wage", "farmer", "unemployed", "small_business", "other"],
+      "states": ["Andhra Pradesh"],
+      "income_max": 25000,
+      "age_min": 45,
+      "age_max": 60,
+      "special_categories": ["sc_st", "minority", "widow", "single_woman", "disabled"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "₹18,750 per year for 4 years (Total ₹75,000 financial grant)",
+    "benefit_te": "నాలుగేళ్లపాటు ఏడాదికి ₹18,750 ఆర్థిక సహాయం (మొత్తం ₹75,000)",
+    "estimated_annual_value": 18750,
+    "documents_en": [
+      "Aadhaar Card",
+      "Caste & Income Certificate",
+      "Rice Card / Ration Card",
+      "Unencumbered Bank Account"
+    ],
+    "documents_te": [
+      "ఆధార్ కార్డు",
+      "కులం మరియు ఆదాయ ధ్రువీకరణ పత్రం",
+      "రైస్ కార్డు / రేషన్ కార్డు",
+      "బ్యాంకు ఖాతా వివరాలు"
+    ],
+    "apply_via_en": "Grama / Ward Sachivalayam or Navasakam Portal",
+    "apply_via_te": "గ్రామ / వార్డు సచివాలయం లేదా నవశకం పోర్టల్ ద్వారా",
+    "why_qualify_en": "You are an eligible woman aged 45–60 from a priority community establishing a sustainable livelihood.",
+    "why_qualify_te": "45-60 ఏళ్ల వయస్సు గల అర్హతగల మహిళగా మీకు ఈ వార్షిక ఆర్థిక తోడ్పాటు పొందే సంపూర్ణ హక్కు ఉంది."
+  },
+  {
+    "id": "ysr-rythu-bharosa",
+    "name_en": "YSR Rythu Bharosa",
+    "name_te": "వైఎస్సార్ రైతు భరోసా",
+    "category": "agriculture",
+    "state": "Andhra Pradesh",
+    "eligibility": {
+      "occupations": ["farmer"],
+      "states": ["Andhra Pradesh"],
+      "income_max": null,
+      "age_min": 18,
+      "age_max": 99,
+      "special_categories": ["none", "widow", "senior_citizen", "disabled", "sc_st", "minority", "single_woman"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "₹13,500 per year direct income support to farmer families",
+    "benefit_te": "రైతు కుటుంబాలకు ఏడాదికి ₹13,500 పెట్టుబడి భరోసా",
+    "estimated_annual_value": 13500,
+    "documents_en": [
+      "Land Ownership Documents (1B / Adangal)",
+      "CCRC (for Tenant Farmers)",
+      "Aadhaar Card and Bank Account"
+    ],
+    "documents_te": [
+      "భూమి పట్టా / అడంగల్ / 1B పత్రాలు",
+      "కౌలు రైతు గుర్తింపు కార్డు (CCRC)",
+      "ఆధార్ కార్డు మరియు బ్యాంక్ పాస్‌బుక్"
+    ],
+    "apply_via_en": "Rythu Bharosa Kendra (RBK) or Village Secretariat",
+    "apply_via_te": "రైతు భరోసా కేంద్రం (RBK) లేదా గ్రామ సచివాలయం",
+    "why_qualify_en": "You are an active landholder or tenant cultivator in Andhra Pradesh.",
+    "why_qualify_te": "ఆంధ్రప్రదేశ్ రాష్ట్రంలో సాగుచేస్తున్న రైతుగా మీకు ఈ వ్యవసాయ పెట్టుబడి భరోసా లభిస్తుంది."
+  },
+  {
+    "id": "kalyana-lakshmi",
+    "name_en": "Kalyana Lakshmi / Shaadi Mubarak",
+    "name_te": "కళ్యాణ లక్ష్మి / షాదీ ముబారక్",
+    "category": "social_welfare",
+    "state": "Telangana",
+    "eligibility": {
+      "occupations": ["any"],
+      "states": ["Telangana"],
+      "income_max": 25000,
+      "age_min": 18,
+      "age_max": 35,
+      "special_categories": ["none", "sc_st", "minority", "widow", "single_woman", "disabled"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "₹1,00,116 one-time marriage assistance for the bride",
+    "benefit_te": "వధువు వివాహానికి ₹1,00,116 ఒకేసారి ఆర్థిక సహాయం",
+    "estimated_annual_value": 100116,
+    "documents_en": [
+      "Bride & Groom Aadhaar Cards",
+      "Bride Age Proof (SSC Certificate/Date of Birth)",
+      "Income Certificate (under ₹2 Lakh/year)",
+      "Wedding Card / Marriage Certificate",
+      "Bride Mother's Bank Account Passbook"
+    ],
+    "documents_te": [
+      "వధువు మరియు వరుడి ఆధార్ కార్డులు",
+      "వధువు వయస్సు ధ్రువీకరణ పత్రం (18 ఏళ్లు నిండి ఉండాలి)",
+      "తహశీల్దార్ ఆదాయ సర్టిఫికేట్",
+      "వివాహ ఆహ్వాన పత్రిక / సర్టిఫికేట్",
+      "వధువు తల్లి బ్యాంక్ అకౌంట్ పాస్‌బుక్"
+    ],
+    "apply_via_en": "Telangana ePass Portal (telanganaepass.cgg.gov.in) or MeeSeva",
+    "apply_via_te": "తెలంగాణ ఈపాస్ పోర్టల్ లేదా మీసేవ కేంద్రం",
+    "why_qualify_en": "Low-income household supporting an eligible bride's marriage in Telangana.",
+    "why_qualify_te": "తెలంగాణ రాష్ట్రంలో నిరుపేద కుటుంబాలకు వివాహ వేడుక ఖర్చుల కోసం ఇచ్చే హక్కు ఇది."
+  },
+  {
+    "id": "aarogyasri",
+    "name_en": "Aarogyasri / Dr. YSR Aarogyasri Health Scheme",
+    "name_te": "ఆరోగ్యశ్రీ / వైఎస్సార్ ఆరోగ్యశ్రీ ఆరోగ్య బీమా పథకం",
+    "category": "healthcare",
+    "state": "All",
+    "eligibility": {
+      "occupations": ["any"],
+      "states": ["Telangana", "Andhra Pradesh", "All"],
+      "income_max": 50000,
+      "age_min": 0,
+      "age_max": 99,
+      "special_categories": ["none", "widow", "senior_citizen", "disabled", "sc_st", "minority", "single_woman"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "Cashless hospitalization & surgery up to ₹5,00,000–₹10,00,000 per family",
+    "benefit_te": "ప్రతి కుటుంబానికి ₹5 లక్షల నుండి ₹10 లక్షల వరకు ఉచిత నగదు రహిత చికిత్స",
+    "estimated_annual_value": 50000,
+    "documents_en": [
+      "Aarogyasri Health Card / White Ration Card",
+      "Aadhaar Card of all family members",
+      "Hospital Referral from Government Hospital (if applicable)"
+    ],
+    "documents_te": [
+      "ఆరోగ్యశ్రీ కార్డు / తెల్ల రేషన్ కార్డు",
+      "కుటుంబ సభ్యులందరి ఆధార్ కార్డులు",
+      "ప్రభుత్వ ఆసుపత్రి రిఫరల్ పత్రం"
+    ],
+    "apply_via_en": "Aarogya Mithra desk at any empanelled Network Hospital or PHC",
+    "apply_via_te": "ఏదైనా నెట్‌వర్క్ ఆసుపత్రిలోని ఆరోగ్య మిత్ర హెల్ప్ డెస్క్ లేదా ప్రాథమిక ఆరోగ్య కేంద్రం",
+    "why_qualify_en": "You hold a food security card / fall within the healthcare coverage income threshold.",
+    "why_qualify_te": "పేదరిక గీతకు దిగువన ఉన్న ప్రతి పౌరుడికి ఇది ఉచిత నాణ్యమైన వైద్య హక్కు."
+  },
+  {
+    "id": "nmms-scholarship",
+    "name_en": "National Means-cum-Merit Scholarship (NMMS)",
+    "name_te": "జాతీయ మీన్స్-కమ్-మెరిట్ స్కాలర్‌షిప్ పథకం",
+    "category": "education",
+    "state": "All",
+    "eligibility": {
+      "occupations": ["student"],
+      "states": ["Telangana", "Andhra Pradesh", "All"],
+      "income_max": 25000,
+      "age_min": 12,
+      "age_max": 22,
+      "special_categories": ["none", "sc_st", "minority", "disabled", "single_woman", "widow"],
+      "education_levels": ["school", "intermediate"]
+    },
+    "benefit_en": "₹12,000 per year (₹1,000/month) for studies from Class 9 to 12",
+    "benefit_te": "9 నుండి 12వ తరగతి చదివే విద్యార్థులకు ఏడాదికి ₹12,000 ఉపకార వేతనం",
+    "estimated_annual_value": 12000,
+    "documents_en": [
+      "7th/8th Class Mark Sheet (Minimum 55% marks)",
+      "Income Certificate (Parent income under ₹3.5 Lakh/yr)",
+      "Aadhaar Card & Bank Account in student name",
+      "School Bonafide Certificate"
+    ],
+    "documents_te": [
+      "7వ / 8వ తరగతి మార్కుల జాబితా (కనీసం 55% మార్కులు)",
+      "తల్లిదండ్రుల వార్షిక ఆదాయ ధ్రువీకరణ పత్రం",
+      "విద్యార్థి ఆధార్ కార్డు మరియు బ్యాంకు ఖాతా",
+      "పాఠశాల బోనఫైడ్ సర్టిఫికేట్"
+    ],
+    "apply_via_en": "National Scholarship Portal (scholarships.gov.in) via School Headmaster",
+    "apply_via_te": "నేషనల్ స్కాలర్‌షిప్ పోర్టల్ (scholarships.gov.in) లేదా ప్రధానోపాధ్యాయుల ద్వారా",
+    "why_qualify_en": "You are a school student from a low-income household pursuing higher secondary education.",
+    "why_qualify_te": "మీ చదువును ఆపకుండా ముందుకు సాగడానికి ప్రభుత్వం అందించే ప్రోత్సాహక స్కాలర్‌షిప్."
+  },
+  {
+    "id": "pm-kisan",
+    "name_en": "PM-KISAN Samman Nidhi",
+    "name_te": "పీఎం కిసాన్ సమ్మాన్ నిధి",
+    "category": "agriculture",
+    "state": "All",
+    "eligibility": {
+      "occupations": ["farmer"],
+      "states": ["Telangana", "Andhra Pradesh", "All"],
+      "income_max": null,
+      "age_min": 18,
+      "age_max": 99,
+      "special_categories": ["none", "widow", "senior_citizen", "disabled", "sc_st", "minority", "single_woman"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "₹6,000 per year in 3 direct bank transfers of ₹2,000 each",
+    "benefit_te": "ఏడాదికి ₹6,000 (ప్రతి 4 నెలలకు ₹2,000 నేరుగా బ్యాంకు ఖాతాలో జమ)",
+    "estimated_annual_value": 6000,
+    "documents_en": [
+      "Aadhaar Card with mobile linkage",
+      "Land Record / RoR / 1B document",
+      "NPCI Aadhaar-seeded Bank Account",
+      "e-KYC biometric/OTP verification"
+    ],
+    "documents_te": [
+      "మొబైల్ నంబర్ లింక్ అయిన ఆధార్ కార్డు",
+      "భూమి పట్టా / రికార్డు పత్రాలు",
+      "ఆధార్ సీడింగ్ అయిన బ్యాంక్ ఖాతా",
+      "ఈ-కేవైసీ (e-KYC) వెరిఫికేషన్"
+    ],
+    "apply_via_en": "pmkisan.gov.in portal or nearest Common Service Center (CSC)",
+    "apply_via_te": "pmkisan.gov.in పోర్టల్ లేదా సమీపంలోని సీఎస్‌సీ / మీసేవ కేంద్రం",
+    "why_qualify_en": "You are a cultivable landholding farmer family with active bank registration.",
+    "why_qualify_te": "భూమి కలిగి వ్యవసాయం చేస్తున్న రైతు కుటుంబాలకు ఇది కేంద్ర ప్రభుత్వ ప్రత్యక్ష ఆదాయ సహాయం."
+  },
+  {
+    "id": "pmay-housing",
+    "name_en": "Pradhan Mantri Awas Yojana (PMAY - Pucca Housing)",
+    "name_te": "ప్రధాన మంత్రి ఆవాస్ యోజన (గృహ నిర్మాణ పథకం)",
+    "category": "housing",
+    "state": "All",
+    "eligibility": {
+      "occupations": ["daily_wage", "farmer", "unemployed", "homemaker", "small_business", "other"],
+      "states": ["Telangana", "Andhra Pradesh", "All"],
+      "income_max": 25000,
+      "age_min": 21,
+      "age_max": 99,
+      "special_categories": ["none", "widow", "senior_citizen", "disabled", "sc_st", "minority", "single_woman"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "₹1,50,000 to ₹2,50,000 financial subsidy for pucca house construction",
+    "benefit_te": "పక్కా ఇంటి నిర్మాణం కోసం ₹1.5 లక్షల నుండి ₹2.5 లక్షల వరకు ప్రభుత్వ సబ్సిడీ",
+    "estimated_annual_value": 150000,
+    "documents_en": [
+      "Aadhaar Card of head of family & spouse",
+      "Proof of no other pucca house in India (Affidavit)",
+      "House site patta / land possession certificate",
+      "BPL / Food Security Ration Card"
+    ],
+    "documents_te": [
+      "కుటుంబ పెద్ద మరియు జీవిత భాగస్వామి ఆధార్ కార్డు",
+      "పక్కా ఇల్లు లేనట్లు స్వీయ ధ్రువీకరణ",
+      "ఇంటి స్థలం పట్టా / యాజమాన్య పత్రం",
+      "తెల్ల రేషన్ కార్డు / BPL కార్డ్"
+    ],
+    "apply_via_en": "Gram Panchayat / Ward Sachivalayam / Housing Corporation Office",
+    "apply_via_te": "గ్రామ పంచాయతీ / వార్డు సచివాలయం లేదా గృహ నిర్మాణ సంస్థ కార్యాలయం",
+    "why_qualify_en": "Low-income household without an existing pucca house in family ownership.",
+    "why_qualify_te": "సొంతంగా పక్కా ఇల్లు లేని ప్రతి పేద కుటుంబానికి గౌరవప్రదమైన గృహ హక్కు."
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "name_en": "Sukanya Samriddhi Yojana (Daughter Financial Security)",
+    "name_te": "సుకన్య సమృద్ధి యోజన (బాలికల భవిష్యత్ భరోసా)",
+    "category": "girl_child",
+    "state": "All",
+    "eligibility": {
+      "occupations": ["any"],
+      "states": ["Telangana", "Andhra Pradesh", "All"],
+      "income_max": null,
+      "age_min": 18,
+      "age_max": 99,
+      "special_categories": ["none", "widow", "senior_citizen", "disabled", "sc_st", "minority", "single_woman"],
+      "education_levels": ["any"]
+    },
+    "benefit_en": "High 8.2%+ tax-free compound interest with sovereign government guarantee for daughter's future",
+    "benefit_te": "ఆడపిల్లల భవిష్యత్తు కోసం 8.2%+ అత్యధిక వడ్డీ మరియు పన్ను మినహాయింపులతో కూడిన భద్రత",
+    "estimated_annual_value": 15000,
+    "documents_en": [
+      "Girl Child Birth Certificate (under age 10)",
+      "Parent / Legal Guardian Aadhaar & PAN Card",
+      "Address Proof (Ration card / Electricity bill)",
+      "Passport size photographs"
+    ],
+    "documents_te": [
+      "బాలిక జనన ధ్రువీకరణ పత్రం (10 ఏళ్లలోపు వయస్సు)",
+      "తల్లిదండ్రుల ఆధార్ మరియు పాన్ కార్డు",
+      "నివాస ధ్రువీకరణ పత్రం",
+      "పాస్‌పోర్ట్ సైజ్ ఫోటోలు"
+    ],
+    "apply_via_en": "Any Post Office or authorized Nationalized Bank branch",
+    "apply_via_te": "సమీప తపాలా కార్యాలయం (పోస్టాఫీసు) లేదా జాతీయ బ్యాంకు శాఖ",
+    "why_qualify_en": "Parent/guardian of a girl child under age 10 securing education and marriage corpus.",
+    "why_qualify_te": "10 సంవత్సరాలలోపు ఆడపిల్ల ఉన్న ప్రతి తల్లిదండ్రులకు ఉన్నత విద్యకు భరోసా కల్పించే ఉత్తమ పథకం."
+  }
+]
