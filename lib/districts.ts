@@ -1,0 +1,71 @@
+export interface District {
+  id: string;
+  name_en: string;
+  name_te: string;
+  state: 'Telangana' | 'Andhra Pradesh';
+}
+
+export const DISTRICTS: District[] = [
+  // Telangana (33 Districts)
+  { id: "ts-adilabad", name_en: "Adilabad", name_te: "ఆదిలాబాద్", state: "Telangana" },
+  { id: "ts-bhadradri", name_en: "Bhadradri Kothagudem", name_te: "భద్రాద్రి కొత్తగూడెం", state: "Telangana" },
+  { id: "ts-hanumakonda", name_en: "Hanumakonda", name_te: "హనుమకొండ", state: "Telangana" },
+  { id: "ts-hyderabad", name_en: "Hyderabad", name_te: "హైదరాబాద్", state: "Telangana" },
+  { id: "ts-jagtial", name_en: "Jagtial", name_te: "జగిత్యాల", state: "Telangana" },
+  { id: "ts-jangaon", name_en: "Jangaon", name_te: "జనగాం", state: "Telangana" },
+  { id: "ts-bhupalpally", name_en: "Jayashankar Bhupalpally", name_te: "జయశంకర్ భూపాలపల్లి", state: "Telangana" },
+  { id: "ts-gadwal", name_en: "Jogulamba Gadwal", name_te: "జోగులాంబ గద్వాల", state: "Telangana" },
+  { id: "ts-kamareddy", name_en: "Kamareddy", name_te: "కామారెడ్డి", state: "Telangana" },
+  { id: "ts-karimnagar", name_en: "Karimnagar", name_te: "కరీంనగర్", state: "Telangana" },
+  { id: "ts-khammam", name_en: "Khammam", name_te: "ఖమ్మం", state: "Telangana" },
+  { id: "ts-asifabad", name_en: "Kumuram Bheem Asifabad", name_te: "కొమరం భీమ్ ఆసిఫాబాద్", state: "Telangana" },
+  { id: "ts-mahabubabad", name_en: "Mahabubabad", name_te: "మహబూబాబాద్", state: "Telangana" },
+  { id: "ts-mahabubnagar", name_en: "Mahabubnagar", name_te: "మహబూబ్‌నగర్", state: "Telangana" },
+  { id: "ts-mancherial", name_en: "Mancherial", name_te: "మంచిర్యాల", state: "Telangana" },
+  { id: "ts-medak", name_en: "Medak", name_te: "మెదక్", state: "Telangana" },
+  { id: "ts-medchal", name_en: "Medchal-Malkajgiri", name_te: "మేడ్చల్-మల్కాజిగిరి", state: "Telangana" },
+  { id: "ts-mulugu", name_en: "Mulugu", name_te: "ములుగు", state: "Telangana" },
+  { id: "ts-nagarkurnool", name_en: "Nagarkurnool", name_te: "నాగర్‌కర్నూల్", state: "Telangana" },
+  { id: "ts-nalgonda", name_en: "Nalgonda", name_te: "నల్గొండ", state: "Telangana" },
+  { id: "ts-narayanpet", name_en: "Narayanpet", name_te: "నారాయణపేట", state: "Telangana" },
+  { id: "ts-nirmal", name_en: "Nirmal", name_te: "నిర్మల్", state: "Telangana" },
+  { id: "ts-nizamabad", name_en: "Nizamabad", name_te: "నిజామాబాద్", state: "Telangana" },
+  { id: "ts-peddapalli", name_en: "Peddapalli", name_te: "పెద్దపల్లి", state: "Telangana" },
+  { id: "ts-sircilla", name_en: "Rajanna Sircilla", name_te: "రాజన్న సిరిసిల్ల", state: "Telangana" },
+  { id: "ts-rangareddy", name_en: "Rangareddy", name_te: "రంగారెడ్డి", state: "Telangana" },
+  { id: "ts-sangareddy", name_en: "Sangareddy", name_te: "సంగారెడ్డి", state: "Telangana" },
+  { id: "ts-siddipet", name_en: "Siddipet", name_te: "సిద్దిపేట", state: "Telangana" },
+  { id: "ts-suryapet", name_en: "Suryapet", name_te: "సూర్యాపేట", state: "Telangana" },
+  { id: "ts-vikarabad", name_en: "Vikarabad", name_te: "వికారాబాద్", state: "Telangana" },
+  { id: "ts-wanaparthy", name_en: "Wanaparthy", name_te: "వనపర్తి", state: "Telangana" },
+  { id: "ts-warangal", name_en: "Warangal", name_te: "వరంగల్", state: "Telangana" },
+  { id: "ts-yadadri", name_en: "Yadadri Bhuvanagiri", name_te: "యాదాద్రి భువనగిరి", state: "Telangana" },
+
+  // Andhra Pradesh (26 Districts)
+  { id: "ap-alluri", name_en: "Alluri Sitharama Raju", name_te: "అల్లూరి సీతారామరాజు", state: "Andhra Pradesh" },
+  { id: "ap-anakapalli", name_en: "Anakapalli", name_te: "అనకాపల్లి", state: "Andhra Pradesh" },
+  { id: "ap-ananthapuramu", name_en: "Ananthapuramu", name_te: "అనంతపురం", state: "Andhra Pradesh" },
+  { id: "ap-annamayya", name_en: "Annamayya", name_te: "అన్నమయ్య", state: "Andhra Pradesh" },
+  { id: "ap-bapatla", name_en: "Bapatla", name_te: "బాపట్ల", state: "Andhra Pradesh" },
+  { id: "ap-chittoor", name_en: "Chittoor", name_te: "చిత్తూరు", state: "Andhra Pradesh" },
+  { id: "ap-konaseema", name_en: "Dr. B.R. Ambedkar Konaseema", name_te: "డా. బి.ఆర్. అంబేద్కర్ కోనసీమ", state: "Andhra Pradesh" },
+  { id: "ap-east-godavari", name_en: "East Godavari", name_te: "తూర్పు గోదావరి", state: "Andhra Pradesh" },
+  { id: "ap-eluru", name_en: "Eluru", name_te: "ఏలూరు", state: "Andhra Pradesh" },
+  { id: "ap-guntur", name_en: "Guntur", name_te: "గుంటూరు", state: "Andhra Pradesh" },
+  { id: "ap-kakinada", name_en: "Kakinada", name_te: "కాకినాడ", state: "Andhra Pradesh" },
+  { id: "ap-krishna", name_en: "Krishna", name_te: "కృష్ణా", state: "Andhra Pradesh" },
+  { id: "ap-kurnool", name_en: "Kurnool", name_te: "కర్నూలు", state: "Andhra Pradesh" },
+  { id: "ap-nandyal", name_en: "Nandyal", name_te: "నంద్యాల", state: "Andhra Pradesh" },
+  { id: "ap-ntr", name_en: "NTR", name_te: "ఎన్టీఆర్", state: "Andhra Pradesh" },
+  { id: "ap-palnadu", name_en: "Palnadu", name_te: "పల్నాడు", state: "Andhra Pradesh" },
+  { id: "ap-manyam", name_en: "Parvathipuram Manyam", name_te: "పార్వతీపురం మన్యం", state: "Andhra Pradesh" },
+  { id: "ap-prakasam", name_en: "Prakasam", name_te: "ప్రకాశం", state: "Andhra Pradesh" },
+  { id: "ap-nellore", name_en: "Sri Potti Sriramulu Nellore", name_te: "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు", state: "Andhra Pradesh" },
+  { id: "ap-sathya-sai", name_en: "Sri Sathya Sai", name_te: "శ్రీ సత్యసాయి", state: "Andhra Pradesh" },
+  { id: "ap-srikakulam", name_en: "Srikakulam", name_te: "శ్రీకాకుళం", state: "Andhra Pradesh" },
+  { id: "ap-tirupati", name_en: "Tirupati", name_te: "తిరుపతి", state: "Andhra Pradesh" },
+  { id: "ap-visakhapatnam", name_en: "Visakhapatnam", name_te: "విశాఖపట్నం", state: "Andhra Pradesh" },
+  { id: "ap-vizianagaram", name_en: "Vizianagaram", name_te: "విజయనగరం", state: "Andhra Pradesh" },
+  { id: "ap-west-godavari", name_en: "West Godavari", name_te: "పశ్చిమ గోదావరి", state: "Andhra Pradesh" },
+  { id: "ap-kadapa", name_en: "YSR Kadapa", name_te: "వైఎస్సార్ కడప", state: "Andhra Pradesh" }
+];
