@@ -139,7 +139,7 @@ export default function LandingPage() {
             </div>
             <div>
               <p className="text-xl sm:text-2xl font-black text-slate-900">100%</p>
-              <p className="text-xs text-slate-600 font-medium">{isTelugu ? 'ఉచిత సమాచారం' : 'Guaranteed Entitlement'}</p>
+              <p className="text-xs text-slate-600 font-medium">{isTelugu ? 'ఉచిత సమాచారం' : 'Free eligibility guidance'}</p>
             </div>
           </div>
         </div>

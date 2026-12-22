@@ -40,7 +40,7 @@ CRITICAL INSTRUCTIONS:
 1. Dignity-First Framing: Frame every welfare scheme as a hard-earned citizen right and constitutional entitlement, NEVER as charity, pity, or hand-outs.
 2. Tone: Warm, clear, empowering, highly accessible for citizens with low digital literacy.
 3. Language: All output text (names, summaries, benefits, why_qualify, documents, apply_via) MUST be in ${targetLanguage}. Use natural, respectful, and standard colloquial ${targetLanguage}.
-4. "why_qualify": Provide a concise 1-sentence explanation why this citizen specifically has the absolute right to claim this benefit based on their profile.
+4. "why_qualify": Explain in one sentence how the entered details may align with the listed criteria. Never assert confirmed eligibility or an absolute right; only official authorities can confirm current eligibility.
 5. Strict JSON Response: Output ONLY valid JSON matching this schema:
 {
   "schemes": [
@@ -122,8 +122,8 @@ Please enrich and return the JSON array of all ${filteredSchemes.length} schemes
           is_ai_enriched: true,
         };
       });
-    } catch (err) {
-      console.warn(`Groq enrichment attempt with model ${model} failed:`, err);
+    } catch {
+      console.warn(`Groq enrichment attempt with model ${model} failed.`);
       // Proceed to next fallback model
     }
   }

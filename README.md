@@ -1,7 +1,7 @@
 # Prajala Hakku (ప్రజల హక్కు) 🏛️
 ### AI-Powered Citizen Welfare Entitlement Navigator for Telangana & Andhra Pradesh
 
-[![Next.js](https://img.shields.io/badge/Next.js-14.2-black?style=flat&logo=next.js)](https://nextjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-15.5-black?style=flat&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue?style=flat&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8?style=flat&logo=tailwindcss)](https://tailwindcss.com/)
 [![Groq AI](https://img.shields.io/badge/Groq_AI-Llama_3.3_70B-orange?style=flat)](https://groq.com/)
@@ -82,9 +82,17 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
+## 🚀 Production Deployment
+
+The repository includes a Netlify configuration in `netlify.toml`. Connect this GitHub repository to a Netlify site and deploy with the configured `npm run build` command. The site works without Groq using deterministic matching. If AI explanations are desired, add `GROQ_API_KEY` as a server-side environment variable in the Netlify site settings; do not prefix it with `NEXT_PUBLIC_` or commit a real key.
+
+Run `npm run lint`, `npm run build`, and `npm test` before deployment. For HTTP smoke tests, start the production server with `npm run start` and run `npm run test:e2e` in a second terminal.
+
+---
+
 ## 🛠️ Tech Stack
 
-- **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
 - **Frontend**: React 18, Tailwind CSS, Lucide Icons, Canvas Confetti
 - **Language**: TypeScript
 - **AI Backend**: [Groq Cloud SDK](https://groq.com/)

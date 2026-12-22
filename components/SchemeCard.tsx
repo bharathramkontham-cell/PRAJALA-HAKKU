@@ -123,7 +123,7 @@ export const SchemeCard: React.FC<SchemeCardProps> = ({
             {scheme.is_ai_enriched && (
               <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200 dark:bg-amber-950 dark:text-amber-300 dark:border-amber-800">
                 <Sparkles className="w-3 h-3 text-amber-500" />
-                AI Verified
+                {isTelugu ? 'AI సహాయంతో రూపొందించిన వివరణ' : 'AI-assisted explanation'}
               </span>
             )}
             <AudioHelper textToSpeak={textToRead} language={language} />
@@ -179,6 +179,7 @@ export const SchemeCard: React.FC<SchemeCardProps> = ({
             onClick={() => setIsExpanded(!isExpanded)}
             className="w-full flex items-center justify-between py-2 text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-300 hover:text-brand-600 transition-colors"
             aria-expanded={isExpanded}
+            aria-controls={`scheme-details-${scheme.id}`}
           >
             <span className="flex items-center gap-2">
               <FileText className="w-4 h-4 text-brand-500" />
@@ -191,8 +192,11 @@ export const SchemeCard: React.FC<SchemeCardProps> = ({
             )}
           </button>
 
-          {isExpanded && (
-            <div className="mt-3 space-y-4 pt-2 animate-fadeIn">
+          <div
+            id={`scheme-details-${scheme.id}`}
+            className="mt-3 space-y-4 pt-2 animate-fadeIn"
+            hidden={!isExpanded}
+          >
               {/* Required Documents List */}
               <div className="bg-slate-50 dark:bg-slate-900/50 p-3.5 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
                 <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
@@ -223,8 +227,7 @@ export const SchemeCard: React.FC<SchemeCardProps> = ({
                   </p>
                 </div>
               </div>
-            </div>
-          )}
+          </div>
         </div>
       </div>
     </div>

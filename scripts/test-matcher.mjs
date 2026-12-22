@@ -1,4 +1,5 @@
 import fs from 'fs';
+import assert from 'node:assert/strict';
 import path from 'path';
 
 const schemes = JSON.parse(
@@ -14,7 +15,8 @@ const INCOME_MAP = {
 
 function matchSchemes(profile) {
   const userIncomeMax = INCOME_MAP[profile.incomeBracket] || 25000;
-  const userAge = Number(profile.age) || 30;
+  const numericAge = Number(profile.age);
+  const userAge = Number.isFinite(numericAge) ? numericAge : 30;
   const isTelugu = profile.language === 'te';
 
   const matches = [];
@@ -147,3 +149,13 @@ console.log(`Matched ${res3.length} schemes:`);
 res3.forEach((s) => console.log(` - ${s.name} (Value: ₹${s.estimated_annual_value})`));
 const total3 = res3.reduce((sum, s) => sum + s.estimated_annual_value, 0);
 console.log(`Total Estimated Impact: ₹${total3.toLocaleString('en-IN')}\n`);
+
+assert.ok(res1.some((scheme) => scheme.id === 'rythu-bandhu'));
+assert.ok(res1.some((scheme) => scheme.id === 'pm-kisan'));
+assert.ok(res1.every((scheme) => Number.isFinite(scheme.estimated_annual_value)));
+assert.ok(!res1.some((scheme) => scheme.id === 'ysr-cheyutha'));
+assert.ok(res2.some((scheme) => scheme.id === 'sukanya-samriddhi'));
+assert.ok(res2.some((scheme) => /[\u0C00-\u0C7F]/u.test(scheme.name)));
+assert.ok(res3.some((scheme) => scheme.id === 'nmms-scholarship'));
+assert.ok(!matchSchemes({ ...profile3, age: 0 }).some((scheme) => scheme.id === 'nmms-scholarship'));
+console.log('Matcher assertions passed.');

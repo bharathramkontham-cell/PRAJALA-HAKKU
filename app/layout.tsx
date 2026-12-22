@@ -18,7 +18,7 @@ const notoSansTelugu = Noto_Sans_Telugu({
 export const metadata: Metadata = {
   title: 'Prajala Hakku (ప్రజల హక్కు) | AI Welfare Scheme Navigator',
   description:
-    'AI-powered government welfare scheme navigator for citizens of Telangana and Andhra Pradesh. Know your rights. Claim what is yours.',
+    'A bilingual guide to potential government welfare schemes for citizens of Telangana and Andhra Pradesh. Check possible matches and confirm current eligibility with official authorities.',
   keywords: [
     'Prajala Hakku',
     'Telangana schemes',
@@ -34,7 +34,6 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
 };
 
 export default function RootLayout({

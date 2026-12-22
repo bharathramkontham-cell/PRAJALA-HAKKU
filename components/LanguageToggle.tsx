@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Globe } from 'lucide-react';
 import { Language } from '@/lib/i18n';
 
@@ -15,11 +15,15 @@ export const LanguageToggle: React.FC<LanguageToggleProps> = ({
   onLanguageChange,
   className = '',
 }) => {
+  useEffect(() => {
+    document.documentElement.lang = currentLanguage;
+  }, [currentLanguage]);
+
   return (
     <div
       className={`inline-flex items-center bg-white/90 dark:bg-slate-800/90 backdrop-blur-md p-1 rounded-full border border-slate-200 dark:border-slate-700 shadow-sm ${className}`}
       role="group"
-      aria-label="Language selection"
+      aria-label={currentLanguage === 'te' ? 'భాషను ఎంచుకోండి' : 'Choose language'}
     >
       <div className="flex items-center pl-2 pr-1 text-slate-500">
         <Globe className="w-4 h-4 text-brand-600" />

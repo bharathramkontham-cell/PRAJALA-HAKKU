@@ -73,7 +73,8 @@ const INCOME_MAP: Record<string, number> = {
 export function matchSchemes(profile: UserProfile): MatchedScheme[] {
   const allSchemes = schemesData as Scheme[];
   const userIncomeMax = INCOME_MAP[profile.incomeBracket] || 25000;
-  const userAge = Number(profile.age) || 30;
+  const numericAge = Number(profile.age);
+  const userAge = Number.isFinite(numericAge) ? numericAge : 30;
   const isTelugu = profile.language === 'te';
 
   const matches: { scheme: Scheme; score: number }[] = [];

@@ -37,8 +37,9 @@ export const ProgressBar: React.FC<ProgressBarProps> = ({
           className="h-full bg-gradient-to-r from-brand-500 via-amber-500 to-emerald-500 rounded-full transition-all duration-300 ease-out shadow-sm"
           style={{ width: `${percentage}%` }}
           role="progressbar"
+          aria-label={`${t.stepIndicator} ${currentStep} / ${totalSteps}`}
           aria-valuenow={currentStep}
-          aria-valuemin={1}
+          aria-valuemin={0}
           aria-valuemax={totalSteps}
         />
       </div>

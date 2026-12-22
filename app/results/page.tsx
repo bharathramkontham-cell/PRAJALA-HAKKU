@@ -57,21 +57,25 @@ function ResultsContent() {
       }
     }
 
+    let hasStoredResults = false;
     if (storedResultsStr) {
       try {
         const parsed = JSON.parse(storedResultsStr);
-        if (parsed.schemes && parsed.schemes.length > 0) {
+        if (Array.isArray(parsed.schemes)) {
           setSchemes(parsed.schemes);
           setIsAiEnriched(Boolean(parsed.isAiEnriched));
+          hasStoredResults = true;
         }
       } catch (e) {
         console.error('Failed to parse results', e);
       }
-    } else if (loadedProfile) {
+    }
+
+    if (!hasStoredResults && loadedProfile) {
       // Re-run local match if no cached API results
       const fallbackMatches = matchSchemes({ ...loadedProfile, language: initialLang });
       setSchemes(fallbackMatches);
-    } else {
+    } else if (!hasStoredResults) {
       // Default sample profile for live demo preview if visited directly
       const defaultProfile: UserProfile = {
         districtId: 'ts-karimnagar',
@@ -213,7 +217,7 @@ function ResultsContent() {
           <div className="flex items-center gap-2 text-brand-600 font-bold text-xs uppercase tracking-wider mb-1">
             <Sparkles className="w-4 h-4" />
             <span>
-              {isTelugu ? 'అర్హత ధ్రువీకరణ పూర్తయింది' : 'Verified Welfare Entitlements'}
+              {isTelugu ? 'సంభావ్య పథకాల సరిపోలికలు' : 'Potential Scheme Matches'}
             </span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
@@ -236,7 +240,11 @@ function ResultsContent() {
         />
 
         {/* Category Filters */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-3 mb-6 scrollbar-none no-print">
+        <div
+          className="flex items-center gap-2 overflow-x-auto pb-3 mb-6 scrollbar-none no-print"
+          role="group"
+          aria-label={isTelugu ? 'పథకాల వర్గాల వారీగా వడపోత' : 'Filter schemes by category'}
+        >
           <div className="flex items-center pl-1 pr-2 text-slate-400">
             <Filter className="w-4 h-4" />
           </div>
@@ -252,6 +260,7 @@ function ResultsContent() {
                 key={cat.id}
                 type="button"
                 onClick={() => setActiveCategory(cat.id)}
+                aria-pressed={activeCategory === cat.id}
                 className={`px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all ${
                   activeCategory === cat.id
                     ? 'bg-slate-900 text-white shadow-md'

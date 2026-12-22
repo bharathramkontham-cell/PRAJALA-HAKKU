@@ -132,6 +132,9 @@ function FormWizardContent() {
       });
 
       const data = await res.json();
+      if (!res.ok || !data.success || !Array.isArray(data.schemes)) {
+        throw new Error('Matching service returned an invalid response');
+      }
 
       // Store results in sessionStorage for seamless results view
       sessionStorage.setItem('prajala_results', JSON.stringify(data));
@@ -140,9 +143,10 @@ function FormWizardContent() {
       startTransition(() => {
         router.push(`/results?lang=${language}`);
       });
-    } catch (err) {
-      console.error('Submission error:', err);
-      // Even if fetch fails, redirect to results where local matcher will recover
+    } catch {
+      console.error('Matching service unavailable; using local matching.');
+      sessionStorage.removeItem('prajala_results');
+      sessionStorage.setItem('prajala_profile', JSON.stringify(profile));
       router.push(`/results?lang=${language}`);
     }
   };
@@ -236,6 +240,7 @@ function FormWizardContent() {
               <input
                 type="text"
                 placeholder={t.searchDistrict}
+                aria-label={t.searchDistrict}
                 value={districtSearch}
                 onChange={(e) => setDistrictSearch(e.target.value)}
                 className="w-full p-4 pl-11 rounded-2xl border-2 border-slate-200 bg-white text-slate-900 font-semibold focus:border-brand-500 shadow-sm"
@@ -251,6 +256,7 @@ function FormWizardContent() {
                   const firstTs = DISTRICTS.find((d) => d.state === 'Telangana');
                   if (firstTs) handleDistrictChange(firstTs.id);
                 }}
+                aria-pressed={selectedState === 'Telangana'}
                 className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
                   selectedState === 'Telangana'
                     ? 'bg-brand-600 text-white shadow'
@@ -265,6 +271,7 @@ function FormWizardContent() {
                   const firstAp = DISTRICTS.find((d) => d.state === 'Andhra Pradesh');
                   if (firstAp) handleDistrictChange(firstAp.id);
                 }}
+                aria-pressed={selectedState === 'Andhra Pradesh'}
                 className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
                   selectedState === 'Andhra Pradesh'
                     ? 'bg-brand-600 text-white shadow'
@@ -284,6 +291,7 @@ function FormWizardContent() {
                     key={dist.id}
                     type="button"
                     onClick={() => handleDistrictChange(dist.id)}
+                    aria-pressed={isSelected}
                     className={`p-3.5 rounded-xl border-2 text-left flex items-center justify-between transition-all ${
                       isSelected
                         ? 'border-brand-600 bg-brand-50/80 text-brand-950 shadow-md shadow-brand-600/10'
@@ -328,6 +336,7 @@ function FormWizardContent() {
                   key={item.id}
                   type="button"
                   onClick={() => setOccupation(item.id)}
+                  aria-pressed={isSelected}
                   className={`p-4 rounded-2xl border-2 text-left flex items-start gap-3.5 transition-all ${
                     isSelected
                       ? 'border-brand-600 bg-brand-50/90 text-brand-950 shadow-md shadow-brand-600/10 scale-[1.01]'
@@ -369,7 +378,8 @@ function FormWizardContent() {
                 <button
                   key={item.id}
                   type="button"
-                  onClick={() => setIncomeBracket(item.id as any)}
+                  onClick={() => setIncomeBracket(item.id as UserProfile['incomeBracket'])}
+                  aria-pressed={isSelected}
                   className={`w-full p-4 rounded-2xl border-2 text-left flex items-center justify-between transition-all ${
                     isSelected
                       ? 'border-brand-600 bg-brand-50/90 text-brand-950 shadow-md shadow-brand-600/10'
@@ -412,8 +422,9 @@ function FormWizardContent() {
                 <input
                   id="age-input"
                   type="number"
-                  min={10}
-                  max={100}
+                  min={0}
+                  max={120}
+                  required
                   value={age}
                   onChange={(e) => setAge(Number(e.target.value))}
                   className="w-32 p-4 text-3xl font-black text-center text-slate-900 bg-slate-50 rounded-2xl border-2 border-brand-500 focus:outline-none focus:ring-4 focus:ring-brand-500/20"
@@ -440,6 +451,7 @@ function FormWizardContent() {
                     key={item.val}
                     type="button"
                     onClick={() => setAge(item.val)}
+                    aria-pressed={age === item.val}
                     className={`p-3 rounded-xl border-2 font-bold text-xs sm:text-sm transition-all ${
                       age === item.val
                         ? 'border-brand-600 bg-brand-50 text-brand-950 shadow-sm'
@@ -472,6 +484,7 @@ function FormWizardContent() {
                   key={item.id}
                   type="button"
                   onClick={() => setSpecialCategory(item.id)}
+                  aria-pressed={isSelected}
                   className={`p-4 rounded-2xl border-2 text-left flex items-center justify-between transition-all ${
                     isSelected
                       ? 'border-brand-600 bg-brand-50/90 text-brand-950 shadow-md shadow-brand-600/10 scale-[1.01]'
@@ -505,6 +518,7 @@ function FormWizardContent() {
                   key={item.id}
                   type="button"
                   onClick={() => setEducation(item.id)}
+                  aria-pressed={isSelected}
                   className={`w-full p-4 rounded-2xl border-2 text-left flex items-center justify-between transition-all ${
                     isSelected
                       ? 'border-brand-600 bg-brand-50/90 text-brand-950 shadow-md shadow-brand-600/10'
@@ -569,7 +583,12 @@ function FormWizardContent() {
 
       {/* Loading Modal Overlay */}
       {isLoading && (
-        <div className="fixed inset-0 bg-slate-900/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div
+          className="fixed inset-0 bg-slate-900/80 backdrop-blur-sm z-50 flex items-center justify-center p-4"
+          role="status"
+          aria-live="polite"
+          aria-busy="true"
+        >
           <div className="bg-white rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl border border-slate-100 animate-fadeIn space-y-4">
             <div className="w-16 h-16 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center mx-auto shadow-inner">
               <Loader2 className="w-8 h-8 animate-spin" />
@@ -580,7 +599,7 @@ function FormWizardContent() {
             <p className="text-xs text-slate-600 leading-relaxed font-medium">
               {isTelugu
                 ? 'మీ ప్రొఫైల్‌కు సరిపోయే ప్రభుత్వ పథకాలు మరియు ఆర్థిక ప్రయోజనాలను సిద్ధం చేస్తున్నాము...'
-                : 'Evaluating state eligibility rules & AI verification in English & Telugu...'}
+                : 'Finding possible scheme matches in English & Telugu...'}
             </p>
           </div>
         </div>
