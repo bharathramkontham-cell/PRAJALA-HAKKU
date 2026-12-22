@@ -86,7 +86,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 🚀 Production Deployment
 
-The repository includes a Netlify configuration in `netlify.toml`. Connect this GitHub repository to a Netlify site and deploy with the configured `npm run build` command. The site works without Groq using deterministic matching. If AI explanations are desired, add `GROQ_API_KEY` as a server-side environment variable in the Netlify site settings; do not prefix it with `NEXT_PUBLIC_` or commit a real key.
+Import this GitHub repository into [Vercel](https://vercel.com/new) and deploy using the detected Next.js settings. The site works without Groq using deterministic matching. If AI explanations are desired, add `GROQ_API_KEY` as a server-side environment variable in the Vercel project settings; do not prefix it with `NEXT_PUBLIC_` or commit a real key.
 
 Run `npm run lint`, `npm run build`, and `npm test` before deployment. For HTTP smoke tests, start the production server with `npm run start` and run `npm run test:e2e` in a second terminal.
 
