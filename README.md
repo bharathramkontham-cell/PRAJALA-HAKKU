@@ -7,6 +7,8 @@
 [![Groq AI](https://img.shields.io/badge/Groq_AI-Llama_3.3_70B-orange?style=flat)](https://groq.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
+**Live website:** [prajalahakku.netlify.app](https://prajalahakku.netlify.app)
+
 **Prajala Hakku** (Telugu for *"People's Right"*) is a dignity-first AI web application designed to bridge the awareness gap between eligible citizens and government welfare schemes in Telangana and Andhra Pradesh.
 
 Instead of presenting welfare as charitable aid, Prajala Hakku frames every government scheme as a **hard-earned constitutional right and entitlement**.
